@@ -1,0 +1,54 @@
+
+
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Navbar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+
+    <div class="logo-section">
+      <img src="logo.jpeg" alt="Logo" class="logo">
+      <h1>BrandName</h1>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#" class="active">Services</a></li>
+      <li><a href="#">Pricing</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="controls">
+      <select>
+        <option>EN</option>
+        <option>FR</option>
+        <option>ES</option>
+      </select>
+
+      <select>
+        <option>All Services</option>
+        <option>Design</option>
+        <option>Development</option>
+      </select>
+
+      <select>
+        <option>Country</option>
+        <option>United States</option>
+        <option>India</option>
+      </select>
+    </div>
+
+  </nav>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
